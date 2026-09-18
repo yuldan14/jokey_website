@@ -1,0 +1,6 @@
+{
+  "name": "jokey.website - Proposal & Company Profile",
+  "description": "Executive summary, bukti studi kasus BUMA, arsitektur sistem digital, dan pricelist layanan jokey.website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
