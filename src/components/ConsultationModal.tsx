@@ -109,7 +109,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({
                   onChange={(e) => setSelectedService(e.target.value)}
                   className="w-full h-11 px-3 rounded-lg bg-[#0d1b33] border border-[#434655]/40 text-[#d7e2ff] text-[13px] focus:outline-none focus:border-[#7bd0ff]"
                 >
-                  <option value="Growth Operational Suite">Growth Operational Suite (Standar BUMA)</option>
+                  <option value="Growth Operational Suite">Growth Operational Suite</option>
                   <option value="Starter Automation">Starter Automation (Scraping &amp; Rekap)</option>
                   <option value="Enterprise Custom">Enterprise Custom (Multi-Site &amp; RBAC)</option>
                   <option value="Custom Consultation">Kebutuhan Kustom Lainnya</option>
