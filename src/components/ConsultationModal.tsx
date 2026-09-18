@@ -25,7 +25,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({
   const handleSubmitWhatsApp = (e: React.FormEvent) => {
     e.preventDefault();
     const message = `Halo tim jokey.website, saya ingin berkonsultasi mengenai sistem:\n\n*Nama:* ${name || '-'}\n*Perusahaan:* ${company || '-'}\n*Kontak:* ${contact || '-'}\n*Kebutuhan:* ${selectedService}\n*Catatan:* ${notes || '-'}`;
-    const waUrl = `https://wa.me/6281234567890?text=${encodeURIComponent(message)}`;
+    const waUrl = `https://wa.me/6285701796316?text=${encodeURIComponent(message)}`;
     window.open(waUrl, '_blank', 'noopener,noreferrer');
     setIsSubmitted(true);
   };
