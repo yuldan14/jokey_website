@@ -210,62 +210,6 @@ export const SummaryView: React.FC<SummaryViewProps> = ({
             </ul>
           </div>
 
-          {/* Metric Sparkline / Visual Proof Mini-Chart */}
-          <div className="flex flex-col gap-1.5 bg-[#000e26] p-3 rounded-lg border border-[#434655]/30">
-            <div className="flex justify-between items-center">
-              <span className="text-[11px] text-[#c3c6d7] uppercase tracking-wider font-semibold">
-                Dampak Pengurangan Jam Manual
-              </span>
-              <span className="text-[13px] text-[#7bd0ff] font-bold tracking-tight">
-                -72% Waktu Kerja
-              </span>
-            </div>
-
-            {/* Interactive Bar Visualization */}
-            <div className="w-full h-16 flex items-end gap-2 pt-2 border-b border-[#434655]/30 pb-1">
-              <button
-                type="button"
-                onClick={() => setSelectedChartBar('spreadsheet')}
-                className={`flex-1 bg-[#1c2a43] rounded-t flex flex-col items-center justify-end pb-1.5 transition-all cursor-pointer ${
-                  selectedChartBar === 'spreadsheet' ? 'ring-2 ring-[#8d90a0] bg-[#27354e]' : 'hover:bg-[#27354e]'
-                }`}
-                style={{ height: '90%' }}
-              >
-                <span className="text-[10px] text-[#c3c6d7] font-semibold">Spreadsheet</span>
-                <span className="text-[9px] text-[#8d90a0]">~280 jam</span>
-              </button>
-
-              <button
-                type="button"
-                onClick={() => setSelectedChartBar('semiauto')}
-                className={`flex-1 bg-[#1c2a43] rounded-t flex flex-col items-center justify-end pb-1.5 transition-all cursor-pointer ${
-                  selectedChartBar === 'semiauto' ? 'ring-2 ring-[#8d90a0] bg-[#27354e]' : 'hover:bg-[#27354e]'
-                }`}
-                style={{ height: '65%' }}
-              >
-                <span className="text-[10px] text-[#c3c6d7] font-semibold">Semi-Auto</span>
-                <span className="text-[9px] text-[#8d90a0]">~195 jam</span>
-              </button>
-
-              <button
-                type="button"
-                onClick={() => setSelectedChartBar('jokey')}
-                className={`flex-1 bg-gradient-to-t from-[#2563eb] to-[#7bd0ff] rounded-t flex flex-col items-center justify-end pb-1.5 shadow-[0_0_14px_rgba(56,189,248,0.5)] transition-all cursor-pointer ${
-                  selectedChartBar === 'jokey' ? 'ring-2 ring-white scale-[1.02]' : ''
-                }`}
-                style={{ height: '24%' }}
-              >
-                <span className="text-[10px] text-[#00174b] font-bold">Jokey</span>
-                <span className="text-[9px] text-[#002a78] font-semibold">~78 jam</span>
-              </button>
-            </div>
-
-            {/* Micro details on active bar */}
-            <div className="flex justify-between items-center text-[11px] text-[#c3c6d7] pt-0.5">
-              <span>Efisiensi: <strong className="text-[#7bd0ff]">Hemat ~202 Jam Kerja/Bulan</strong></span>
-              <span className="text-[10px] text-[#8d90a0]">(Audit Operasional BUMA)</span>
-            </div>
-          </div>
 
           {/* Tech Stack Chips Section */}
           <div className="flex flex-col gap-1.5">
@@ -288,19 +232,7 @@ export const SummaryView: React.FC<SummaryViewProps> = ({
             </div>
           </div>
 
-          {/* Operational Photo Verification with Hotlinked Image */}
-          <div className="relative w-full h-40 rounded-lg overflow-hidden bg-[#27354e] border border-[#434655]/30 group">
-            <img
-              alt="Live Production View BUMA Operations"
-              className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7uuJshBs7huOunhiOEXv8bUirfxVmQdfzgBq5Vj2TKhK6TRev-IZcy5pNQlw4Md87EcgJmd6Nz6dIUrKSEpWtUtSa-1D8QVOpd8WcFL9A551u7QTRc1zVxdyWtme7RNhrnQ4MOpoYBBW239SXSvgG9_Xayyd8LwTnUV1BWejRHlY5x1YUtQUSjnMEb31Idznb7RYzDsozkBry-KFoV0UPZrDlLZKbQLUb6FKfQ6_k-5Q1g7gbxfN5"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#000e26]/80 via-transparent to-transparent"></div>
-            <div className="absolute bottom-2 left-2 px-2.5 py-1 rounded bg-[#000e26]/85 backdrop-blur text-[11px] text-[#d7e2ff] font-medium border border-[#434655]/40 flex items-center gap-1.5">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#7bd0ff] animate-pulse"></span>
-              <span>Live Production View • BUMA Operations</span>
-            </div>
-          </div>
+          
         </div>
       </div>
 
